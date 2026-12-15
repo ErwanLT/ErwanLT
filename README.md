@@ -58,14 +58,30 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>⚡ Java Benchmark</h3>
       <p><strong>Comparing Java backend frameworks</strong></p>
       <p>
         A practical benchmark exploring startup time, memory consumption and response
         performance across different Java backend frameworks.
       </p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      </p>
       <a href="https://github.com/ErwanLT/java-benchmark">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛰️ Station AOT-1 (Micronaut Demo)</h3>
+      <p><strong>A hands-on Micronaut tutorial series</strong></p>
+      <p>
+        Build an orbital station module by module across 15 episodes and 7 explorations,
+        mastering Micronaut's compile-time approach: DI, AOT, REST, data, security, and GraalVM.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Micronaut-000000?style=flat-square&logo=micronaut&logoColor=white" alt="Micronaut" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      </p>
+      <a href="https://github.com/ErwanLT/micronaut-demo">Repository</a>
     </td>
   </tr>
 </table>
